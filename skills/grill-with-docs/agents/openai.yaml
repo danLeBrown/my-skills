@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill with Docs"
+  short_description: "Grill a design, then record its glossary terms and ADRs"
+policy:
+  allow_implicit_invocation: false

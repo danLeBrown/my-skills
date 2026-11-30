@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implement Shared Understanding"
+  short_description: "Execute an agreed design with goal and resumable TODO tracking"
+  default_prompt: "Implement our shared understanding. Track progress in TODO.md, commit focused batches, and open a PR when the agreed work is complete."
