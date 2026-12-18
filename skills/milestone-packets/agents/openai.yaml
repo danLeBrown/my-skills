@@ -1,0 +1,4 @@
+interface:
+  display_name: "Milestone Packets"
+  short_description: "Shared spec, milestones, and multi-agent work packets — no implementation"
+  default_prompt: "Turn our grilled shared understanding into a durable shared spec, milestones, and work packets with handoff contracts. Do not implement product code."
